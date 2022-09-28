@@ -5,3 +5,4 @@
 * Implement database functionality to store and retrieve user information, and reviews.
 
 ## Objectives to Continue
+(To be determined after Sprint 1)
