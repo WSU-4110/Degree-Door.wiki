@@ -7,3 +7,6 @@
   
 # Backlogs for Sprints
 * [Backlog for Sprint 1](https://github.com/WSU-4110/Degree-Door/wiki/Backlog-for-Sprint-1)
+
+# Scrum Meetings
+* [Scrum Meeting 1 on 9/29/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-1-on-9-29-2022)
