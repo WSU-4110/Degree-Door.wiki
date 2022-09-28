@@ -11,9 +11,9 @@ Degree Door members:
 * Majeda Ullah
 
 Technology Stack used to develop the application:
-* Firebase
-* Next.js
-* React
-* Tailwind CSS
-
+* [Firebase](https://firebase.google.com/)
+* [Next.js](https://nextjs.org/)
+* [React](https://reactjs.org/)
+* [Tailwind CSS](https://tailwindcss.com/)
+***
 Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentations will be found on this wiki! 
