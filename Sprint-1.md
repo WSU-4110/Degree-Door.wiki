@@ -1,4 +1,4 @@
-## Sprint 1 Meeting Details 9/24/2022
+## Sprint 1 Meeting Details (Met on 9/24/2022)
 All members of Degree Door met on Zoom on 9/24/2022 to talk about what needs to be accomplished
 for Sprint 1. It was decided that Sprint 1 was to focus on the fundamental features for setting
 up an account for the user and to start posting reviews. 
