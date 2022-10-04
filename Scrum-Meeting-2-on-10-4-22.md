@@ -1,1 +1,13 @@
-Save
+# Meeting Details
+
+## What we did in the previous week:
+* Patrick: User Login - FR20 - Done
+* Elijah: Storing Data - FR18 - Done
+* Grey: Retrieving Data - FR19 - Done
+* Zwar, Ali, and Majeda - User interface - Home page - In progress
+
+## What will we accomplish next week:
+* Team will work together to finish the remaining tasks in the first sprint
+
+## Is there anything blocking our progress?
+* Outside of classes, there is nothing blocking our progress.
