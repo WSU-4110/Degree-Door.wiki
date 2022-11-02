@@ -7,4 +7,4 @@
 * Implement the favorite degree components such that a user's favorite degrees will be displayed on the home page.
 
 ## Objectives to Continue
-All objectives have been completed for Sprint 1.
+(To be determined after Sprint 2)
