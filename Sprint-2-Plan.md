@@ -8,19 +8,21 @@ for Sprint 2. It was decided that Sprint 2 was to focus on including a lot of im
 * Allow the user to type in the search bar component
 
 ***
+
 2. "As a registered user, if I am searching for a degree page, I want the results to lead me to that page."
 * Return results from the search bar
-* 
+* Each result should direct the user to that degree's home page
+
 ***
-3. "As a registered user, I want to be able to make a post on the website so I can share my insights on a specific degree."
-* Create a form component that a user can use to write information
-* Allow the user to submit the review form
-* Store the data in a database
-* Retrieve the data from the database
 
+3. "As a registered user, if I like a degree, I want to be able to follow it."
+* Create a component to allow a user to favorite a degree page
 
-**Ali Farhat/Majeda Ullah:**
-* UI for the home page that will be displayed to the user when they log in
+***
+
+4. "As a registered user, if I followed a degree, I want to be able to access it easily without needing to search for it."
+* Create a component to display the user's favorite degree pages on their home page.
+
 
 ## Tasks:
 * Zwar Ahmed and Patrick Ducusin - Work on creating a template for the degree pages and a functioning search bar
