@@ -3,7 +3,7 @@
   
 # Sprint Plans
 * [Sprint 1](https://github.com/WSU-4110/Degree-Door/wiki/Sprint-1-Plan)
-* [Sprint 2](https://github.com/WSU-4110/Degree-Door/wiki/Sprint-Plan-2)
+* [Sprint 2](https://github.com/WSU-4110/Degree-Door/wiki/Sprint-2-Plan)
 
   
 # Backlogs for Sprints
