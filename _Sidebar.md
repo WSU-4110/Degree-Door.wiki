@@ -19,3 +19,4 @@
 * [Scrum Meeting 6 on 10/18/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-6-on-10-18-2022)
 * [Scrum Meeting 7 on 10/25/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-7-on-10-25-2022)
 * [Scrum Meeting 8 on 10/27/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-8-on-10-27-2022)
+* [Scrum Meeting 9 on 11/01/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-9-on-11-1-2022)
