@@ -4,12 +4,12 @@ for Sprint 1. It was decided that Sprint 1 was to focus on the fundamental featu
 up an account for the user and to start posting reviews. 
 
 ## User Stories
-1. "As a student, if I do not have an account on Degree Door, I want to be able to register for one to access all the features on the website".
+1. "As a student, if I do not have an account on Degree Door, I want to be able to register for one to access all the features on the website."
 * Create a register page UI that a user can use to create an account.
 * Allow the user to submit the form of data to create the account.
 * Connect with the authentication service to create the account.
 ***
-2. "As a registered user, I want to be able to log into my account to access the features of Degree Door.
+2. "As a registered user, I want to be able to log into my account to access the features of Degree Door."
 * Create a login page UI that a user can use to log in to their account.
 * Redirect a user to their home page if they successfully logged in.
 * Create a home page UI to let the user know they have successfully logged in.
