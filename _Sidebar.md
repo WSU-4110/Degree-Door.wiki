@@ -13,7 +13,7 @@
 * [Backlog for Sprint 3](https://github.com/WSU-4110/Degree-Door/wiki/Backlog-for-Sprint-3)
 
 # Scrum Meetings
-* [Scrum Meeting 1 on 9/29/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-1-on-9-29-2022)
+* [Scrum Meeting 1 on 9/29/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-01-on-9-29-2022)
 * [Scrum Meeting 2 on 10/4/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-2-on-10-4-22)
 * [Scrum Meeting 3 on 10/6/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-3-on-10-6-2022)
 * [Scrum Meeting 4 on 10/11/2022](https://github.com/WSU-4110/Degree-Door/wiki/Scrum-Meeting-4-on-10-11-2022)
